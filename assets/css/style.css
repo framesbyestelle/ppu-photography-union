@@ -497,6 +497,28 @@ p { margin: 0 0 1em; color: var(--ink-soft); }
   font-size: 0.92rem;
 }
 
+.fees {
+  max-width: 860px;
+  margin: 56px auto 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: #fff;
+  padding: 32px;
+}
+.fees h2 { font-size: 1.5rem; margin-bottom: 8px; }
+.fees dl { margin: 0; }
+.fee-row { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.fee-row dt {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: var(--font-head);
+  font-weight: 700;
+}
+.fee-amount { color: var(--accent); white-space: nowrap; }
+.fee-row dd { margin: 6px 0 0; font-size: 0.95rem; color: var(--ink-soft); }
+.fees-note { margin-top: 18px; font-size: 0.88rem; color: var(--muted); }
+
 /* ==========================================================================
    Team
    ========================================================================== */
@@ -542,6 +564,10 @@ p { margin: 0 0 1em; color: var(--ink-soft); }
 
 .team-card--alumni img { filter: grayscale(0.6); opacity: 0.85; }
 .team-card--alumni .role { color: var(--muted); }
+
+.team-group { margin-top: 56px; font-size: 1.6rem; }
+.team-group:first-child { margin-top: 0; }
+.team-group + .team-grid { margin-top: 24px; }
 
 .team-empty-state {
   max-width: 560px;
