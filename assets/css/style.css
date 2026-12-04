@@ -235,7 +235,8 @@ p { margin: 0 0 1em; color: var(--ink-soft); }
    Hero
    ========================================================================== */
 .hero {
-  padding: 72px 0 40px;
+  padding-top: 72px;
+  padding-bottom: 40px;
   text-align: center;
 }
 .hero--watermarked {
